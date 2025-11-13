@@ -895,12 +895,12 @@
   <header>
     <h1>Safiyya Naila</h1>
     <nav>
-      <a href="#home">Beranda</a>
-      <a href="#tentang">Tentang</a>
-      <a href="#layanan">Layanan</a>
-      <a href="#katalog">Katalog</a>
-      <a href="#testimoni">Testimoni</a>
-      <a href="#kontak">Kontak</a>
+      <a href="#home" data-id="nav-home">Beranda</a>
+      <a href="#tentang" data-id="nav-about">Tentang</a>
+      <a href="#layanan" data-id="nav-services">Layanan</a>
+      <a href="#katalog" data-id="nav-catalog">Katalog</a>
+      <a href="#testimoni" data-id="nav-testimonials">Testimoni</a>
+      <a href="#kontak" data-id="nav-contact">Kontak</a>
       <button class="cart-btn" id="cartBtn">
         <i class="fas fa-shopping-cart"></i>
         <span class="cart-count" id="cartCount">0</span>
@@ -916,7 +916,7 @@
   <div class="overlay" id="overlay"></div>
   <div class="cart-sidebar" id="cartSidebar">
     <div class="cart-header">
-      <h3>Keranjang Belanja</h3>
+      <h3 data-id="cart-title">Keranjang Belanja</h3>
       <button class="close-cart" id="closeCart">
         <i class="fas fa-times"></i>
       </button>
@@ -925,17 +925,17 @@
       <!-- Cart items will be added here dynamically -->
       <div class="empty-cart">
         <i class="fas fa-shopping-cart"></i>
-        <p>Keranjang belanja kosong</p>
-        <small>Silakan tambahkan produk dari katalog</small>
+        <p data-id="cart-empty">Keranjang belanja kosong</p>
+        <small data-id="cart-empty-desc">Silakan tambahkan produk dari katalog</small>
       </div>
     </div>
     <div class="cart-footer">
       <div class="cart-total">
-        <span>Total:</span>
+        <span data-id="cart-total">Total:</span>
         <span class="total-price" id="cartTotal">Rp 0</span>
       </div>
       <button class="checkout-btn" id="checkoutBtn" disabled>
-        <i class="fas fa-whatsapp"></i> Pesan via WhatsApp
+        <i class="fas fa-whatsapp"></i> <span data-id="cart-checkout">Pesan via WhatsApp</span>
       </button>
     </div>
   </div>
@@ -945,13 +945,13 @@
       <h1 data-id="hero-title">Mitra Terpercaya untuk Beras dan Telur Berkualitas</h1>
       <p data-id="hero-tagline">Menyediakan produk segar, berkualitas, dan layanan profesional untuk bisnis serta rumah tangga Anda.</p>
       <a href="https://wa.me/6282296316151" target="_blank"><button class="btn" data-id="cta">Hubungi Kami</button></a>
-      <a href="#katalog"><button class="btn btn-outline">Lihat Produk</button></a>
+      <a href="#katalog"><button class="btn btn-outline" data-id="view-products">Lihat Produk</button></a>
     </div>
   </section>
 
   <section id="tentang">
-    <h2>Tentang Kami</h2>
-    <p>
+    <h2 data-id="about-title">Tentang Kami</h2>
+    <p data-id="about-description">
       Safiyya Naila adalah toko penyedia beras dan telur premium di Makassar yang berkomitmen menghadirkan bahan pangan berkualitas tinggi.
       Dengan pengalaman dan kepercayaan pelanggan, kami terus berinovasi untuk memastikan setiap produk sampai di tangan Anda dalam kondisi terbaik.
     </p>
@@ -959,71 +959,71 @@
     <div class="stats">
       <div class="stat-item">
         <span class="stat-number" id="stat1">1250</span>
-        <span class="stat-label">Pelanggan Setia</span>
+        <span class="stat-label" data-id="stats-customers">Pelanggan Setia</span>
       </div>
       <div class="stat-item">
         <span class="stat-number" id="stat2">7</span>
-        <span class="stat-label">Produk Tersedia</span>
+        <span class="stat-label" data-id="stats-products">Produk Tersedia</span>
       </div>
       <div class="stat-item">
         <span class="stat-number" id="stat3">8</span>
-        <span class="stat-label">Tahun Pengalaman</span>
+        <span class="stat-label" data-id="stats-experience">Tahun Pengalaman</span>
       </div>
     </div>
   </section>
 
   <section id="layanan">
-    <h2>Layanan Kami</h2>
+    <h2 data-id="services-title">Layanan Kami</h2>
     <div class="service-container">
       <div class="service-card">
         <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80" alt="Beras Premium">
-        <h3>Beras Premium</h3>
-        <p>Beras pulen pilihan dengan kualitas terbaik untuk kebutuhan rumah tangga dan bisnis Anda.</p>
+        <h3 data-id="service-rice">Beras Premium</h3>
+        <p data-id="service-rice-desc">Beras pulen pilihan dengan kualitas terbaik untuk kebutuhan rumah tangga dan bisnis Anda.</p>
       </div>
       <div class="service-card">
         <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80" alt="Telur Segar">
-        <h3>Telur Segar</h3>
-        <p>Telur ayam segar dengan standar kebersihan dan mutu tinggi setiap hari.</p>
+        <h3 data-id="service-eggs">Telur Segar</h3>
+        <p data-id="service-eggs-desc">Telur ayam segar dengan standar kebersihan dan mutu tinggi setiap hari.</p>
       </div>
     </div>
   </section>
 
   <section id="katalog">
-    <h2>Katalog Produk</h2>
+    <h2 data-id="catalog-title">Katalog Produk</h2>
     <div class="catalog-container">
       <div class="product-card" data-id="1" data-name="Beras Pandan Wangi" data-price="65000" data-image="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80">
         <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80" alt="Beras Pandan Wangi">
         <h3>Beras Pandan Wangi</h3>
-        <p>Wangi alami, pulen, dan cocok untuk segala hidangan.</p>
+        <p data-id="product-pandan-desc">Wangi alami, pulen, dan cocok untuk segala hidangan.</p>
         <span class="price">Rp65.000 / 5kg</span>
-        <span class="badge badge-premium">Terlaris</span>
+        <span class="badge badge-premium" data-id="product-bestseller">Terlaris</span>
         <div class="product-actions">
-          <button class="add-to-cart-btn">
-            <i class="fas fa-cart-plus"></i> Tambah
+          <button class="add-to-cart-btn" data-id="product-add">
+            <i class="fas fa-cart-plus"></i> <span data-id="product-add-text">Tambah</span>
           </button>
         </div>
       </div>
       <div class="product-card" data-id="2" data-name="Beras Rojolele" data-price="68000" data-image="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80">
         <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80" alt="Beras Rojolele">
         <h3>Beras Rojolele</h3>
-        <p>Beras pulen khas Indonesia dengan aroma dan rasa yang khas.</p>
+        <p data-id="product-rojolele-desc">Beras pulen khas Indonesia dengan aroma dan rasa yang khas.</p>
         <span class="price">Rp68.000 / 5kg</span>
-        <span class="badge badge-lokal">Lokal Premium</span>
+        <span class="badge badge-lokal" data-id="product-local">Lokal Premium</span>
         <div class="product-actions">
-          <button class="add-to-cart-btn">
-            <i class="fas fa-cart-plus"></i> Tambah
+          <button class="add-to-cart-btn" data-id="product-add">
+            <i class="fas fa-cart-plus"></i> <span data-id="product-add-text">Tambah</span>
           </button>
         </div>
       </div>
       <div class="product-card" data-id="3" data-name="Beras Basmati" data-price="95000" data-image="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80">
         <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80" alt="Beras Basmati">
         <h3>Beras Basmati</h3>
-        <p>Beras import berkualitas dengan butiran panjang dan aroma harum.</p>
+        <p data-id="product-basmati-desc">Beras import berkualitas dengan butiran panjang dan aroma harum.</p>
         <span class="price">Rp95.000 / 5kg</span>
-        <span class="badge badge-import">Import</span>
+        <span class="badge badge-import" data-id="product-import">Import</span>
         <div class="product-actions">
-          <button class="add-to-cart-btn">
-            <i class="fas fa-cart-plus"></i> Tambah
+          <button class="add-to-cart-btn" data-id="product-add">
+            <i class="fas fa-cart-plus"></i> <span data-id="product-add-text">Tambah</span>
           </button>
         </div>
       </div>
@@ -1031,48 +1031,48 @@
       <div class="product-card" data-id="4" data-name="Telur Ayam Kampung" data-price="32000" data-image="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80">
         <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80" alt="Telur Ayam Kampung">
         <h3>Telur Ayam Kampung</h3>
-        <p>Telur segar alami dengan gizi tinggi dan cita rasa khas.</p>
+        <p data-id="product-kampung-desc">Telur segar alami dengan gizi tinggi dan cita rasa khas.</p>
         <span class="price">Rp32.000 / kg</span>
-        <span class="badge badge-alam">Alami</span>
+        <span class="badge badge-alam" data-id="product-natural">Alami</span>
         <div class="product-actions">
-          <button class="add-to-cart-btn">
-            <i class="fas fa-cart-plus"></i> Tambah
+          <button class="add-to-cart-btn" data-id="product-add">
+            <i class="fas fa-cart-plus"></i> <span data-id="product-add-text">Tambah</span>
           </button>
         </div>
       </div>
       <div class="product-card" data-id="5" data-name="Telur Ayam Ras" data-price="26000" data-image="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80">
         <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80" alt="Telur Ayam Ras">
         <h3>Telur Ayam Ras</h3>
-        <p>Telur segar dengan harga ekonomis, cocok untuk kebutuhan sehari-hari.</p>
+        <p data-id="product-ras-desc">Telur segar dengan harga ekonomis, cocok untuk kebutuhan sehari-hari.</p>
         <span class="price">Rp26.000 / kg</span>
-        <span class="badge badge-ekonomis">Ekonomis</span>
+        <span class="badge badge-ekonomis" data-id="product-economical">Ekonomis</span>
         <div class="product-actions">
-          <button class="add-to-cart-btn">
-            <i class="fas fa-cart-plus"></i> Tambah
+          <button class="add-to-cart-btn" data-id="product-add">
+            <i class="fas fa-cart-plus"></i> <span data-id="product-add-text">Tambah</span>
           </button>
         </div>
       </div>
       <div class="product-card" data-id="6" data-name="Telur Pasteurisasi" data-price="35000" data-image="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80">
         <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80" alt="Telur Pasteurisasi">
         <h3>Telur Pasteurisasi</h3>
-        <p>Telur yang telah dipasteurisasi untuk keamanan dan kualitas terjamin.</p>
+        <p data-id="product-pasteur-desc">Telur yang telah dipasteurisasi untuk keamanan dan kualitas terjamin.</p>
         <span class="price">Rp35.000 / kg</span>
-        <span class="badge badge-hygienis">Hygienis</span>
+        <span class="badge badge-hygienis" data-id="product-hygienic">Hygienis</span>
         <div class="product-actions">
-          <button class="add-to-cart-btn">
-            <i class="fas fa-cart-plus"></i> Tambah
+          <button class="add-to-cart-btn" data-id="product-add">
+            <i class="fas fa-cart-plus"></i> <span data-id="product-add-text">Tambah</span>
           </button>
         </div>
       </div>
       <div class="product-card" data-id="7" data-name="Telur Omega-3" data-price="38000" data-image="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80">
         <img src="https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=800&q=80" alt="Telur Omega-3">
         <h3>Telur Omega-3</h3>
-        <p>Telur dengan kandungan omega-3 tinggi untuk kesehatan optimal.</p>
+        <p data-id="product-omega-desc">Telur dengan kandungan omega-3 tinggi untuk kesehatan optimal.</p>
         <span class="price">Rp38.000 / kg</span>
-        <span class="badge badge-sehat">Sehat</span>
+        <span class="badge badge-sehat" data-id="product-healthy">Sehat</span>
         <div class="product-actions">
-          <button class="add-to-cart-btn">
-            <i class="fas fa-cart-plus"></i> Tambah
+          <button class="add-to-cart-btn" data-id="product-add">
+            <i class="fas fa-cart-plus"></i> <span data-id="product-add-text">Tambah</span>
           </button>
         </div>
       </div>
@@ -1080,19 +1080,20 @@
   </section>
 
   <section id="testimoni">
-    <h2>Testimoni Klien</h2>
+    <h2 data-id="testimonials-title">Testimoni Klien</h2>
     <div class="testimonial-container">
       <div class="testimonial-card"><p>"Kualitas berasnya sangat bagus dan pulen!"</p><strong>- Andi Nurul Mutmainna</strong></div>
       <div class="testimonial-card"><p>"Telur segar dan pengiriman cepat!"</p><strong>- Nurul Aulia</strong></div>
       <div class="testimonial-card"><p>"Pelayanan ramah dan produk berkualitas."</p><strong>- Nurnadillah</strong></div>
       <div class="testimonial-card"><p>"Sangat puas dengan beras premium-nya."</p><strong>- Anjelista Mayabubun</strong></div>
       <div class="testimonial-card"><p>"Telur selalu segar dan bersih!"</p><strong>- Saniyuniati Rasid</strong></div>
+      <div class="testimonial-card"><p>"Harga kompetitif dengan kualitas terbaik!"</p><strong>- Josh Christopher Sarra</strong></div>
     </div>
   </section>
 
   <section id="kontak">
-    <h2>Kontak Kami</h2>
-    <p>Hubungi kami untuk pemesanan atau informasi lebih lanjut:</p>
+    <h2 data-id="contact-title">Kontak Kami</h2>
+    <p data-id="contact-description">Hubungi kami untuk pemesanan atau informasi lebih lanjut:</p>
     
     <div class="contact-info">
       <div class="contact-item">
@@ -1108,30 +1109,30 @@
     <div class="social-links">
       <a href="https://wa.me/6282296316151" target="_blank">
         <i class="fab fa-whatsapp"></i>
-        <span>Chat via WhatsApp</span>
+        <span data-id="contact-whatsapp">Chat via WhatsApp</span>
       </a>
       <a href="https://maps.app.goo.gl/14nbMWpjiM7W8L5v8?g_st=aw" target="_blank">
         <i class="fas fa-map-marker-alt"></i>
-        <span>Lihat di Google Maps</span>
+        <span data-id="contact-maps">Lihat di Google Maps</span>
       </a>
     </div>
     
     <form id="contactForm">
-      <input type="text" placeholder="Nama" required>
+      <input type="text" placeholder="Nama" required data-id="form-name">
       <input type="email" placeholder="Email" required>
-      <input type="tel" placeholder="Nomor Telepon">
-      <textarea placeholder="Pesan" rows="4" required></textarea>
-      <button class="btn" type="submit">Kirim Pesan</button>
+      <input type="tel" placeholder="Nomor Telepon" data-id="form-phone">
+      <textarea placeholder="Pesan" rows="4" required data-id="form-message"></textarea>
+      <button class="btn" type="submit" data-id="form-submit">Kirim Pesan</button>
     </form>
   </section>
 
   <footer>
     <p>© 2025 Safiyya Naila. All Rights Reserved.</p>
     <p>
-      <a href="#home">Beranda</a> | 
-      <a href="#tentang">Tentang</a> | 
-      <a href="#katalog">Katalog</a> | 
-      <a href="#kontak">Kontak</a>
+      <a href="#home" data-id="footer-home">Beranda</a> | 
+      <a href="#tentang" data-id="footer-about">Tentang</a> | 
+      <a href="#katalog" data-id="footer-catalog">Katalog</a> | 
+      <a href="#kontak" data-id="footer-contact">Kontak</a>
     </p>
   </footer>
 
@@ -1140,10 +1141,197 @@
   </div>
 
   <div class="notification" id="notification">
-    Pesan Anda telah terkirim! Kami akan membalas secepatnya.
+    <span data-id="notification-message">Pesan Anda telah terkirim! Kami akan membalas secepatnya.</span>
   </div>
 
   <script>
+    // === TRANSLATION DATA ===
+    const translations = {
+      id: {
+        // Navigation
+        'nav-home': 'Beranda',
+        'nav-about': 'Tentang',
+        'nav-services': 'Layanan',
+        'nav-catalog': 'Katalog',
+        'nav-testimonials': 'Testimoni',
+        'nav-contact': 'Kontak',
+        
+        // Hero Section
+        'hero-title': 'Mitra Terpercaya untuk Beras dan Telur Berkualitas',
+        'hero-tagline': 'Menyediakan produk segar, berkualitas, dan layanan profesional untuk bisnis serta rumah tangga Anda.',
+        'cta': 'Hubungi Kami',
+        'view-products': 'Lihat Produk',
+        
+        // About Section
+        'about-title': 'Tentang Kami',
+        'about-description': 'Safiyya Naila adalah toko penyedia beras dan telur premium di Makassar yang berkomitmen menghadirkan bahan pangan berkualitas tinggi. Dengan pengalaman dan kepercayaan pelanggan, kami terus berinovasi untuk memastikan setiap produk sampai di tangan Anda dalam kondisi terbaik.',
+        'stats-customers': 'Pelanggan Setia',
+        'stats-products': 'Produk Tersedia',
+        'stats-experience': 'Tahun Pengalaman',
+        
+        // Services Section
+        'services-title': 'Layanan Kami',
+        'service-rice': 'Beras Premium',
+        'service-rice-desc': 'Beras pulen pilihan dengan kualitas terbaik untuk kebutuhan rumah tangga dan bisnis Anda.',
+        'service-eggs': 'Telur Segar',
+        'service-eggs-desc': 'Telur ayam segar dengan standar kebersihan dan mutu tinggi setiap hari.',
+        
+        // Catalog Section
+        'catalog-title': 'Katalog Produk',
+        'product-pandan-desc': 'Wangi alami, pulen, dan cocok untuk segala hidangan.',
+        'product-rojolele-desc': 'Beras pulen khas Indonesia dengan aroma dan rasa yang khas.',
+        'product-basmati-desc': 'Beras import berkualitas dengan butiran panjang dan aroma harum.',
+        'product-kampung-desc': 'Telur segar alami dengan gizi tinggi dan cita rasa khas.',
+        'product-ras-desc': 'Telur segar dengan harga ekonomis, cocok untuk kebutuhan sehari-hari.',
+        'product-pasteur-desc': 'Telur yang telah dipasteurisasi untuk keamanan dan kualitas terjamin.',
+        'product-omega-desc': 'Telur dengan kandungan omega-3 tinggi untuk kesehatan optimal.',
+        'product-bestseller': 'Terlaris',
+        'product-local': 'Lokal Premium',
+        'product-import': 'Import',
+        'product-natural': 'Alami',
+        'product-economical': 'Ekonomis',
+        'product-hygienic': 'Hygienis',
+        'product-healthy': 'Sehat',
+        'product-add': 'Tambah',
+        'product-add-text': 'Tambah',
+        
+        // Testimonials Section
+        'testimonials-title': 'Testimoni Klien',
+        
+        // Contact Section
+        'contact-title': 'Kontak Kami',
+        'contact-description': 'Hubungi kami untuk pemesanan atau informasi lebih lanjut:',
+        'contact-whatsapp': 'Chat via WhatsApp',
+        'contact-maps': 'Lihat di Google Maps',
+        'form-name': 'Nama',
+        'form-phone': 'Nomor Telepon',
+        'form-message': 'Pesan',
+        'form-submit': 'Kirim Pesan',
+        
+        // Cart
+        'cart-title': 'Keranjang Belanja',
+        'cart-empty': 'Keranjang belanja kosong',
+        'cart-empty-desc': 'Silakan tambahkan produk dari katalog',
+        'cart-total': 'Total:',
+        'cart-checkout': 'Pesan via WhatsApp',
+        
+        // Notification
+        'notification-message': 'Pesan Anda telah terkirim! Kami akan membalas secepatnya.',
+        
+        // Footer
+        'footer-home': 'Beranda',
+        'footer-about': 'Tentang',
+        'footer-catalog': 'Katalog',
+        'footer-contact': 'Kontak'
+      },
+      en: {
+        // Navigation
+        'nav-home': 'Home',
+        'nav-about': 'About',
+        'nav-services': 'Services',
+        'nav-catalog': 'Catalog',
+        'nav-testimonials': 'Testimonials',
+        'nav-contact': 'Contact',
+        
+        // Hero Section
+        'hero-title': 'Trusted Partner for Quality Rice and Eggs',
+        'hero-tagline': 'Providing fresh, high-quality products and professional service for your business and home.',
+        'cta': 'Contact Us',
+        'view-products': 'View Products',
+        
+        // About Section
+        'about-title': 'About Us',
+        'about-description': 'Safiyya Naila is a premium rice and egg supplier in Makassar committed to providing high-quality food ingredients. With customer experience and trust, we continue to innovate to ensure every product reaches you in the best condition.',
+        'stats-customers': 'Loyal Customers',
+        'stats-products': 'Available Products',
+        'stats-experience': 'Years Experience',
+        
+        // Services Section
+        'services-title': 'Our Services',
+        'service-rice': 'Premium Rice',
+        'service-rice-desc': 'Selected fluffy rice with the best quality for your household and business needs.',
+        'service-eggs': 'Fresh Eggs',
+        'service-eggs-desc': 'Fresh chicken eggs with high hygiene standards and quality every day.',
+        
+        // Catalog Section
+        'catalog-title': 'Product Catalog',
+        'product-pandan-desc': 'Natural fragrance, fluffy, and suitable for all dishes.',
+        'product-rojolele-desc': 'Typical Indonesian fluffy rice with distinctive aroma and taste.',
+        'product-basmati-desc': 'Quality imported rice with long grains and fragrant aroma.',
+        'product-kampung-desc': 'Natural fresh eggs with high nutrition and distinctive taste.',
+        'product-ras-desc': 'Fresh eggs at economical prices, suitable for daily needs.',
+        'product-pasteur-desc': 'Pasteurized eggs for guaranteed safety and quality.',
+        'product-omega-desc': 'Eggs with high omega-3 content for optimal health.',
+        'product-bestseller': 'Bestseller',
+        'product-local': 'Local Premium',
+        'product-import': 'Import',
+        'product-natural': 'Natural',
+        'product-economical': 'Economical',
+        'product-hygienic': 'Hygienic',
+        'product-healthy': 'Healthy',
+        'product-add': 'Add to Cart',
+        'product-add-text': 'Add',
+        
+        // Testimonials Section
+        'testimonials-title': 'Client Testimonials',
+        
+        // Contact Section
+        'contact-title': 'Contact Us',
+        'contact-description': 'Contact us for orders or more information:',
+        'contact-whatsapp': 'Chat via WhatsApp',
+        'contact-maps': 'View on Google Maps',
+        'form-name': 'Name',
+        'form-phone': 'Phone Number',
+        'form-message': 'Message',
+        'form-submit': 'Send Message',
+        
+        // Cart
+        'cart-title': 'Shopping Cart',
+        'cart-empty': 'Shopping cart is empty',
+        'cart-empty-desc': 'Please add products from catalog',
+        'cart-total': 'Total:',
+        'cart-checkout': 'Order via WhatsApp',
+        
+        // Notification
+        'notification-message': 'Your message has been sent! We will reply as soon as possible.',
+        
+        // Footer
+        'footer-home': 'Home',
+        'footer-about': 'About',
+        'footer-catalog': 'Catalog',
+        'footer-contact': 'Contact'
+      }
+    };
+
+    // === LANGUAGE MANAGEMENT ===
+    let currentLang = 'id';
+
+    function updateLanguage(lang) {
+      currentLang = lang;
+      const elements = document.querySelectorAll('[data-id]');
+      
+      elements.forEach(element => {
+        const key = element.getAttribute('data-id');
+        if (translations[lang][key]) {
+          if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+            element.placeholder = translations[lang][key];
+          } else {
+            element.textContent = translations[lang][key];
+          }
+        }
+      });
+      
+      // Update WhatsApp message language
+      updateWhatsAppMessageLanguage(lang);
+      
+      localStorage.setItem('safiyyaNailaLanguage', lang);
+    }
+
+    function updateWhatsAppMessageLanguage(lang) {
+      // This will be used when generating WhatsApp messages
+      window.whatsappLang = lang;
+    }
+
     // === CART FUNCTIONALITY ===
     let cart = [];
     const cartBtn = document.getElementById('cartBtn');
@@ -1182,7 +1370,10 @@
         addToCart(productId, productName, productPrice, productImage);
         
         // Show notification
-        showNotification(`${productName} ditambahkan ke keranjang!`);
+        const message = currentLang === 'id' 
+          ? `${productName} ditambahkan ke keranjang!`
+          : `${productName} added to cart!`;
+        showNotification(message);
       });
     });
 
@@ -1234,8 +1425,8 @@
         cartItems.innerHTML = `
           <div class="empty-cart">
             <i class="fas fa-shopping-cart"></i>
-            <p>Keranjang belanja kosong</p>
-            <small>Silakan tambahkan produk dari katalog</small>
+            <p data-id="cart-empty">${currentLang === 'id' ? 'Keranjang belanja kosong' : 'Shopping cart is empty'}</p>
+            <small data-id="cart-empty-desc">${currentLang === 'id' ? 'Silakan tambahkan produk dari katalog' : 'Please add products from catalog'}</small>
           </div>
         `;
         checkoutBtn.disabled = true;
@@ -1290,15 +1481,23 @@
       if (cart.length === 0) return;
 
       const phoneNumber = '6282296316151';
-      let message = `Halo Safiyya Naila, saya ingin memesan:\n\n`;
+      let message = '';
       
-      cart.forEach(item => {
-        message += `• ${item.name} - ${item.quantity} x Rp ${item.price.toLocaleString()}\n`;
-      });
-      
-      const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
-      message += `\nTotal: Rp ${total.toLocaleString()}\n\n`;
-      message += `Nama: \nAlamat: \nNo. HP: `;
+      if (currentLang === 'id') {
+        message = `Halo Safiyya Naila, saya ingin memesan:\n\n`;
+        cart.forEach(item => {
+          message += `• ${item.name} - ${item.quantity} x Rp ${item.price.toLocaleString()}\n`;
+        });
+        message += `\nTotal: Rp ${cart.reduce((sum, item) => sum + (item.price * item.quantity), 0).toLocaleString()}\n\n`;
+        message += `Nama: \nAlamat: \nNo. HP: `;
+      } else {
+        message = `Hello Safiyya Naila, I would like to order:\n\n`;
+        cart.forEach(item => {
+          message += `• ${item.name} - ${item.quantity} x Rp ${item.price.toLocaleString()}\n`;
+        });
+        message += `\nTotal: Rp ${cart.reduce((sum, item) => sum + (item.price * item.quantity), 0).toLocaleString()}\n\n`;
+        message += `Name: \nAddress: \nPhone: `;
+      }
       
       const encodedMessage = encodeURIComponent(message);
       const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
@@ -1330,6 +1529,10 @@
       
       // Initialize cart
       initCart();
+      
+      // Initialize language
+      const savedLang = localStorage.getItem('safiyyaNailaLanguage') || 'id';
+      updateLanguage(savedLang);
     });
 
     // === DARK/LIGHT MODE ===
@@ -1353,9 +1556,9 @@
     // === LANGUAGE TOGGLE ===
     const langToggle = document.getElementById('lang-toggle');
     langToggle.addEventListener('click', () => {
-      const isID = langToggle.textContent.includes('ID');
-      langToggle.textContent = isID ? 'EN | ID' : 'ID | EN';
-      // Add your translation logic here
+      const newLang = currentLang === 'id' ? 'en' : 'id';
+      updateLanguage(newLang);
+      langToggle.textContent = newLang === 'id' ? 'EN | ID' : 'ID | EN';
     });
 
     // === STATS ANIMATION ===
